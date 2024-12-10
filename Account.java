@@ -12,12 +12,24 @@ public class Account {
         if (amount <= 0) return false;
         balance += amount;
         return true;
+    
+    public String toString() {
+        return String.format("[%s] %s - Balance: %.2f", accountNumber, ownerName, balance);
     }
+}
 
     public boolean withdraw(double amount) {
         if (amount <= 0 || amount > balance) return false;
         balance -= amount;
         return true;
+    
+    public String toString() {
+        return String.format("[%s] %s - Balance: %.2f", accountNumber, ownerName, balance);
+    }
+}
+
+    public String toString() {
+        return String.format("[%s] %s - Balance: %.2f", accountNumber, ownerName, balance);
     }
 }
 
@@ -26,12 +38,24 @@ public class Account {
         if (amount <= 0) return false;
         balance += amount;
         return true;
+    
+    public String toString() {
+        return String.format("[%s] %s - Balance: %.2f", accountNumber, ownerName, balance);
     }
+}
 
     public boolean withdraw(double amount) {
         if (amount <= 0 || amount > balance) return false;
         balance -= amount;
         return true;
+    
+    public String toString() {
+        return String.format("[%s] %s - Balance: %.2f", accountNumber, ownerName, balance);
+    }
+}
+
+    public String toString() {
+        return String.format("[%s] %s - Balance: %.2f", accountNumber, ownerName, balance);
     }
 }
     public String getOwnerName() { return ownerName; 
@@ -39,12 +63,24 @@ public class Account {
         if (amount <= 0) return false;
         balance += amount;
         return true;
+    
+    public String toString() {
+        return String.format("[%s] %s - Balance: %.2f", accountNumber, ownerName, balance);
     }
+}
 
     public boolean withdraw(double amount) {
         if (amount <= 0 || amount > balance) return false;
         balance -= amount;
         return true;
+    
+    public String toString() {
+        return String.format("[%s] %s - Balance: %.2f", accountNumber, ownerName, balance);
+    }
+}
+
+    public String toString() {
+        return String.format("[%s] %s - Balance: %.2f", accountNumber, ownerName, balance);
     }
 }
     public double getBalance() { return balance; 
@@ -52,12 +88,24 @@ public class Account {
         if (amount <= 0) return false;
         balance += amount;
         return true;
+    
+    public String toString() {
+        return String.format("[%s] %s - Balance: %.2f", accountNumber, ownerName, balance);
     }
+}
 
     public boolean withdraw(double amount) {
         if (amount <= 0 || amount > balance) return false;
         balance -= amount;
         return true;
+    
+    public String toString() {
+        return String.format("[%s] %s - Balance: %.2f", accountNumber, ownerName, balance);
+    }
+}
+
+    public String toString() {
+        return String.format("[%s] %s - Balance: %.2f", accountNumber, ownerName, balance);
     }
 }
 
@@ -65,11 +113,23 @@ public class Account {
         if (amount <= 0) return false;
         balance += amount;
         return true;
+    
+    public String toString() {
+        return String.format("[%s] %s - Balance: %.2f", accountNumber, ownerName, balance);
     }
+}
 
     public boolean withdraw(double amount) {
         if (amount <= 0 || amount > balance) return false;
         balance -= amount;
         return true;
+    
+    public String toString() {
+        return String.format("[%s] %s - Balance: %.2f", accountNumber, ownerName, balance);
+    }
+}
+
+    public String toString() {
+        return String.format("[%s] %s - Balance: %.2f", accountNumber, ownerName, balance);
     }
 }

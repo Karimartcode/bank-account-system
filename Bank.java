@@ -24,6 +24,22 @@ public class Bank {
             System.out.println(a);
     }
 
+    public boolean transfer(String from, String to, double amount) {
+        Account src = findAccount(from);
+        Account dst = findAccount(to);
+        if (src == null || dst == null) return false;
+        if (!src.withdraw(amount)) return false;
+        dst.deposit(amount);
+        return true;
+    }
+
+    public boolean removeAccount(String accountNumber) {
+        Account a = findAccount(accountNumber);
+        if (a == null) return false;
+        accounts.remove(a);
+        return true;
+    }
+
     public int size() {
         return accounts.size();
     }
